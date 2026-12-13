@@ -5,6 +5,8 @@ Shared Claude Code agents and their helper scripts for the `job-board-*` repos.
 - `agents/token-audit.md`: audits the token cost of a finished change and writes rules into a repo's CLAUDE.md. Repo-agnostic.
 - `scripts/token_usage.py`: totals turns, context and tokens from a session transcript for a time window.
 
+Tests: `python3 -m unittest discover -s tests -v` (set `UPDATE_GOLDEN=1` to regenerate `tests/fixtures/golden/`).
+
 Each repo links its agent file here, so edits apply everywhere at once:
 
 ```bash
