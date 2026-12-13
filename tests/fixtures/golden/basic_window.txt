@@ -1,0 +1,12 @@
+turns 2 · output 80 · cache read 1,500 · cache write 100 · uncached input 7
+avg context per turn 803 · peak context 902 · compactions 1 · subagent turns 1 · images 0 · full test runs 0 · targeted test runs 0
+
+Largest tool results (~tokens):
+      200  Read   file_path=/work/demo/app.txt
+        1  Bash   ls -la
+
+Per tool (calls, ~tokens returned):
+  Read              1        200
+  Bash              1          1
+
+Files read more than once: none

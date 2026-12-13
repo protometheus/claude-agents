@@ -1,0 +1,16 @@
+turns 2 · output 42 · cache read 250 · cache write 200 · uncached input 7
+avg context per turn 228 · peak context 254 · compactions 0 · subagent turns 0 · images 0 · full test runs 2 · targeted test runs 1
+
+Largest tool results (~tokens):
+      250  Bash   npm test
+        2  Bash   git commit -m 'run npm test later'
+        1  Bash   cat notes/todo.md && pytest tests/test_one.py
+        0  Bash   head -20 notes/todo.md; go test ./...
+
+Per tool (calls, ~tokens returned):
+  Bash              4        253
+
+Files read more than once:
+  2x notes/todo.md
+
+Test runs at: 2030-02-01T08:00:00 (full), 2030-02-01T08:00:00 (targeted), 2030-02-01T08:05:00 (full)
