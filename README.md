@@ -3,6 +3,7 @@
 Shared Claude Code agents and their helper scripts for the `job-board-*` repos.
 
 - `agents/token-audit.md`: audits the token cost of a finished change and writes rules into a repo's CLAUDE.md. Repo-agnostic.
+- `agents/screenshot-refresh.md`: after a merge, recaptures a `job-board-*` repo's README screenshots (`docs/screenshots/`) with headless Chrome and a made-up sample resume when the change was visual, and opens a docs PR. Does nothing otherwise.
 - `scripts/token_usage.py`: totals turns, context and tokens from a session transcript for a time window.
 
 Tests: see [Testing](#testing).
@@ -11,6 +12,7 @@ Each repo links its agent file here, so edits apply everywhere at once:
 
 ```bash
 ln -s ../../../claude-agents/agents/token-audit.md <repo>/.claude/agents/token-audit.md
+ln -s ../../../claude-agents/agents/screenshot-refresh.md <repo>/.claude/agents/screenshot-refresh.md
 ```
 
 The repos are expected to sit side by side (`~/Documents/repos/`). A fresh clone of a single repo has a dangling link until this repo is cloned next to it.
